@@ -1,0 +1,121 @@
+source_file,order_id,date,merchant,expense_category,order_total,tax
+email_001.txt,ORD-928070,2026-05-25,,Clothing,8819.75,1587.55
+email_002.txt,ORD-656650,2026-06-06,,Books,13957.92,2512.43
+email_003.txt,ORD-965434,2026-05-18,BookNest,Books,0.0,2099.28
+email_004.txt,ORD-300020,2026-06-07,BookNest,,6255.66,1126.02
+email_005.txt,ORD-436227,2026-05-04,,Books,2855.96,514.07
+email_006.txt,ORD-568282,2026-05-30,QuickMart,Grocery,-13657.78,2458.4
+email_007.txt,ORD-246659,2026-05-15,GadgetWorld,,1556.18,280.11
+email_008.txt,ORD-811164,2026-07-31,TechZone,Electronics,13579.17,2444.25
+email_009.txt,ORD-238344,2026-05-05,FoodieExpress,Food & Beverage,-8069.44,1452.5
+email_010.txt,ORD-228993,2026-03-28,GadgetWorld,Electronics,0.0,1989.2
+email_011.txt,ORD-713635,2026-05-03,QuickMart,,10297.48,1853.55
+email_012.txt,ORD-622942,2026-04-15,BookNest,Books,3518.83,3483.64
+email_013.txt,ORD-783038,2026-04-30,FoodieExpress,Food & Beverage,-8667.89,1560.22
+email_014.txt,ORD-920623,2026-06-26,PetCorner,Pet Supplies,9755.11,1755.92
+email_015.txt,ORD-155351,2026-03-22,HomeDecorPlus,Home & Living,11913.52,11794.38
+email_016.txt,ORD-914252,2026-07-31,TechZone,Electronics,10665.04,1919.71
+email_017.txt,ORD-998270,2026-03-27,SportsPeak,,2206.05,397.09
+email_018.txt,ORD-322967,2026-05-21,BeautyBliss,Beauty,-1600.95,288.17
+email_019.txt,ORD-498285,2026-07-18,TechZone,Electronics,5503.72,990.67
+email_020.txt,ORD-132874,2026-05-08,,Grocery,13954.55,2511.82
+email_021.txt,ORD-492689,2026-04-18,BeautyBliss,Beauty,12929.38,2327.29
+email_022.txt,ORD-321210,2026-03-30,PetCorner,Pet Supplies,9416.12,1694.9
+email_023.txt,ORD-531744,2026-06-12,HomeDecorPlus,Home & Living,10705.05,1926.91
+email_024.txt,ORD-410105,2026-03-18,BeautyBliss,Beauty,10783.5,1941.03
+email_025.txt,ORD-493067,2026-06-04,BookNest,Books,7048.56,1268.74
+email_026.txt,ORD-259570,2026-06-04,BeautyBliss,Beauty,13654.94,2457.89
+email_027.txt,ORD-782369,2026-04-12,BeautyBliss,Beauty,11328.9,2039.2
+email_028.txt,ORD-877671,2026-04-24,FashionHub,Clothing,11712.73,2108.29
+email_029.txt,ORD-555221,2026-04-28,BookNest,Books,12340.08,2221.21
+email_030.txt,ORD-238695,2026-03-23,BeautyBliss,Beauty,11007.02,1981.26
+email_031.txt,ORD-679732,2026-05-29,FoodieExpress,Food & Beverage,14714.44,2648.6
+email_032.txt,ORD-943608,2026-05-11,BookNest,Books,11851.53,2133.28
+email_033.txt,ORD-206167,2026-05-26,FoodieExpress,Food & Beverage,1257.51,226.35
+email_034.txt,ORD-350511,2026-04-07,TechZone,Electronics,5649.67,1016.94
+email_035.txt,ORD-738252,2026-05-24,BookNest,Books,13473.82,2425.29
+email_036.txt,ORD-344014,2026-03-14,BeautyBliss,Beauty,4387.24,789.7
+email_037.txt,ORD-794108,2026-05-17,PetCorner,Pet Supplies,3052.14,549.39
+email_038.txt,ORD-686302,2026-06-03,GadgetWorld,Electronics,8902.64,1602.48
+email_039.txt,ORD-546182,2026-04-14,FoodieExpress,Food & Beverage,999.7,179.95
+email_040.txt,ORD-395696,2026-06-05,HomeDecorPlus,Home & Living,7444.45,1340.0
+email_041.txt,ORD-175851,2026-05-23,TechZone,Electronics,1417.34,255.12
+email_042.txt,ORD-677466,2026-04-25,PetCorner,Pet Supplies,9285.65,1671.42
+email_043.txt,ORD-328061,2026-04-11,GadgetWorld,Electronics,8529.62,1535.33
+email_044.txt,ORD-143505,2026-05-31,SportsPeak,Sports,9462.96,1703.33
+email_045.txt,ORD-374040,2026-04-17,HomeDecorPlus,Home & Living,11748.53,2114.74
+email_046.txt,ORD-772680,2026-05-01,GadgetWorld,Electronics,12687.33,2283.72
+email_047.txt,ORD-288917,2026-04-27,FoodieExpress,Food & Beverage,5160.84,928.95
+email_048.txt,ORD-196274,2026-05-29,FashionHub,Clothing,1096.96,197.45
+email_049.txt,ORD-265017,2026-03-26,GadgetWorld,Electronics,12621.49,2271.87
+email_050.txt,ORD-356424,2026-04-18,FashionHub,Clothing,12560.03,2260.81
+email_051.txt,ORD-273541,2026-03-28,PetCorner,Pet Supplies,4929.11,887.24
+email_052.txt,ORD-938687,2026-05-17,QuickMart,Grocery,4492.48,808.65
+email_053.txt,ORD-826761,2026-03-24,QuickMart,Grocery,6639.12,1195.04
+email_054.txt,ORD-563894,2026-06-02,GadgetWorld,Electronics,13981.27,2516.63
+email_055.txt,ORD-628722,2026-06-02,BeautyBliss,Beauty,8481.85,1526.73
+email_056.txt,ORD-890981,2026-04-11,BeautyBliss,Beauty,8291.44,1492.46
+email_057.txt,ORD-162495,2026-05-04,GadgetWorld,Electronics,6041.57,1087.48
+email_058.txt,ORD-382701,2026-04-27,BeautyBliss,Beauty,1326.85,238.83
+email_059.txt,ORD-571959,2026-05-08,SportsPeak,Sports,2396.56,431.38
+email_060.txt,ORD-708706,2026-06-02,PetCorner,Pet Supplies,3965.35,713.76
+email_061.txt,ORD-428688,2026-04-03,BeautyBliss,Beauty,1683.25,302.99
+email_062.txt,ORD-333406,2026-06-03,HomeDecorPlus,Home & Living,8305.77,1495.04
+email_063.txt,ORD-193673,2026-04-26,FoodieExpress,Food & Beverage,9979.16,1796.25
+email_064.txt,ORD-120639,2026-05-21,SportsPeak,Sports,3756.86,676.23
+email_065.txt,ORD-859349,2026-03-21,BeautyBliss,Beauty,8981.05,1616.59
+email_066.txt,ORD-739236,2026-05-03,SportsPeak,Sports,1356.21,244.12
+email_067.txt,ORD-963589,2026-03-21,QuickMart,Grocery,14097.98,2537.64
+email_068.txt,ORD-124051,2026-04-17,HomeDecorPlus,Home & Living,12669.5,2280.51
+email_069.txt,ORD-909417,2026-04-29,PetCorner,Pet Supplies,11895.93,2141.27
+email_070.txt,ORD-855889,2026-06-08,PetCorner,Pet Supplies,5745.75,1034.23
+email_071.txt,ORD-961470,2026-04-10,FoodieExpress,Food & Beverage,10879.46,1958.3
+email_072.txt,ORD-300034,2026-06-06,TechZone,Electronics,872.86,157.11
+email_073.txt,ORD-806317,2026-04-28,SportsPeak,Sports,631.37,113.65
+email_074.txt,ORD-303676,2026-03-16,BeautyBliss,Beauty,10383.63,1869.05
+email_075.txt,ORD-110406,2026-05-06,FoodieExpress,Food & Beverage,6315.58,1136.8
+email_076.txt,ORD-468030,2026-05-02,GadgetWorld,Electronics,1546.48,278.37
+email_077.txt,ORD-159103,2026-04-13,PetCorner,Pet Supplies,5366.35,965.94
+email_078.txt,ORD-437675,2026-05-24,SportsPeak,Sports,8626.32,1552.74
+email_079.txt,ORD-654805,2026-04-24,FashionHub,Clothing,5278.93,950.21
+email_080.txt,ORD-662865,2026-06-03,TechZone,Electronics,5427.74,976.99
+email_081.txt,ORD-580304,2026-04-17,QuickMart,Grocery,8851.07,1593.19
+email_082.txt,ORD-648106,2026-03-18,BeautyBliss,Beauty,13736.02,2472.48
+email_083.txt,ORD-405071,2026-03-21,BeautyBliss,Beauty,5342.42,961.64
+email_084.txt,ORD-394619,2026-03-21,BeautyBliss,Beauty,7721.2,1389.82
+email_085.txt,ORD-563526,2026-04-10,TechZone,Electronics,12213.38,2198.41
+email_086.txt,ORD-663268,2026-05-11,PetCorner,Pet Supplies,9222.01,1659.96
+email_087.txt,ORD-594153,2026-05-26,FoodieExpress,Food & Beverage,5279.73,950.35
+email_088.txt,ORD-554742,2026-05-22,GadgetWorld,Electronics,13523.61,2434.25
+email_089.txt,ORD-246489,2026-03-20,HomeDecorPlus,Home & Living,5108.9,919.6
+email_090.txt,ORD-715903,2026-04-18,BookNest,Books,3063.8,551.48
+email_091.txt,ORD-862499,2026-05-14,BookNest,Books,2514.01,452.52
+email_092.txt,ORD-568956,2026-03-14,HomeDecorPlus,Home & Living,1168.26,210.29
+email_093.txt,ORD-853183,2026-03-28,FoodieExpress,Food & Beverage,10161.23,1829.02
+email_094.txt,ORD-190761,2026-04-25,BeautyBliss,Beauty,10673.42,1921.22
+email_095.txt,ORD-545088,2026-05-16,BeautyBliss,Beauty,14647.33,2636.52
+email_096.txt,ORD-755618,2026-06-11,HomeDecorPlus,Home & Living,11117.82,2001.21
+email_097.txt,ORD-621079,2026-06-04,TechZone,Electronics,2962.49,533.25
+email_098.txt,ORD-728632,2026-05-23,PetCorner,Pet Supplies,9212.85,1658.31
+email_099.txt,ORD-911849,2026-05-28,PetCorner,Pet Supplies,13633.57,2454.04
+email_100.txt,ORD-900490,2026-04-04,TechZone,Electronics,8110.74,1459.93
+email_101.txt,ORD-181125,2026-06-05,GadgetWorld,Electronics,7696.93,1385.45
+email_102.txt,ORD-262024,2026-05-09,BookNest,Books,3468.23,624.28
+email_103.txt,ORD-170170,2026-05-20,FashionHub,Clothing,5284.24,951.16
+email_104.txt,ORD-870635,2026-03-21,HomeDecorPlus,Home & Living,7606.51,1369.17
+email_105.txt,ORD-579376,2026-03-16,GadgetWorld,Electronics,2332.03,419.77
+email_106.txt,ORD-120376,2026-05-22,QuickMart,Grocery,5191.54,934.48
+email_107.txt,ORD-569901,2026-04-09,QuickMart,Grocery,14687.53,2643.76
+email_108.txt,ORD-505674,2026-04-01,HomeDecorPlus,Home & Living,12508.12,2251.46
+email_109.txt,ORD-980981,2026-03-30,GadgetWorld,Electronics,3223.57,580.24
+email_110.txt,ORD-259842,2026-03-30,SportsPeak,Sports,10048.48,1808.73
+email_111.txt,ORD-264700,2026-05-03,TechZone,Electronics,8675.26,1561.55
+email_112.txt,ORD-953291,2026-04-10,FashionHub,Clothing,3921.4,705.85
+email_113.txt,ORD-505241,2026-03-15,SportsPeak,Sports,4843.48,871.83
+email_114.txt,ORD-102218,2026-05-08,PetCorner,Pet Supplies,12842.17,2311.59
+email_115.txt,ORD-566700,2026-03-31,GadgetWorld,Electronics,6069.1,1092.44
+email_116.txt,ORD-659362,2026-06-01,HomeDecorPlus,Home & Living,8318.66,1497.36
+email_117.txt,ORD-995779,2026-05-20,PetCorner,Pet Supplies,11052.73,1989.49
+email_118.txt,ORD-615136,2026-04-21,PetCorner,Pet Supplies,8611.97,1550.15
+email_119.txt,ORD-651263,2026-04-15,HomeDecorPlus,Home & Living,10798.5,1943.73
+email_120.txt,ORD-318544,2026-05-18,FashionHub,Clothing,2949.63,530.93
