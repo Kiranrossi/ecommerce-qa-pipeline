@@ -1,4 +1,4 @@
-markdown# E-Commerce Receipt & Merchant Data QA Pipeline
+ E-Commerce Receipt & Merchant Data QA Pipeline
 
 A end-to-end data quality assurance pipeline that simulates a real-world
 e-commerce data operations workflow — extracting structured fields from
